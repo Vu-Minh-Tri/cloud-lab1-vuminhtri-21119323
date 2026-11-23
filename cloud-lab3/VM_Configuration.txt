@@ -5,3 +5,4 @@ RAM: 2048 MB
 Virtual Disk: 20 GB, dynamically allocated
 Network Adapter 1: NAT
 Snapshot: BeforeChange
+Installation mode: Unattended (Ubuntu Server autoinstall)
