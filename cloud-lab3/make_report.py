@@ -45,16 +45,17 @@ p("VirtualBox version: [Help > About VirtualBox]")
 p("Ubuntu Server ISO filename/version: [e.g., ubuntu-24.04.1-live-server-amd64.iso]")
 
 h("2. VM Settings Table", 1)
-tbl = doc.add_table(rows=7, cols=2)
+tbl = doc.add_table(rows=8, cols=2)
 tbl.style = "Light Grid Accent 1"
 rows = [
     ("VM Name", f"CloudLab03-Ubuntu-{SID}"),
-    ("Guest OS", "Ubuntu Server LTS [exact version]"),
+    ("Guest OS", "Ubuntu Server 24.04 LTS (Noble Numbat)"),
     ("vCPU", "2"),
     ("RAM", "2048 MB"),
     ("Virtual Disk", "20 GB, dynamically allocated (VDI)"),
     ("Network Adapter 1", "NAT"),
     ("Snapshot", "BeforeChange"),
+    ("Installation mode", "Unattended (Ubuntu Server autoinstall)"),
 ]
 for i, (k, v) in enumerate(rows):
     tbl.rows[i].cells[0].text = k
